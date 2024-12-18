@@ -1,6 +1,6 @@
 [[home]]
 
-Canales:
+**Canales:**
 
 [Open Neuromorphic](https://www.youtube.com/@openneuromorphic)
 
@@ -12,7 +12,9 @@ Canales:
 
 [James Planck](https://www.youtube.com/@jamesplank8957/videos)
 
-Videos sueltos:
+[IEEE CASS Rio Grande do Sul Chapter](https://www.youtube.com/@cassriograndedosul)
+
+**Videos sueltos:**
 
 [Neuromorphic Computing from the CS perspective](https://www.youtube.com/watch?v=PWOr1_85zeg)
 
