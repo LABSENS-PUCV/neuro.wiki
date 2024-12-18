@@ -12,6 +12,8 @@ Canales:
 
 [James Planck](https://www.youtube.com/@jamesplank8957/videos)
 
+Videos sueltos:
+
 [Neuromorphic Computing from the CS perspective](https://www.youtube.com/watch?v=PWOr1_85zeg)
 
 [Spiking Neural Networks for more efficient AI Algorithms](https://www.youtube.com/watch?v=PeW-TN3P1hk)
